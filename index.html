@@ -1,0 +1,946 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A Stage House é especializada em Home Staging, decoração estratégica e preparação de imóveis para venda ou locação. Valorize seu imóvel e venda mais rápido.">
+  <meta name="keywords" content="Home Staging, Decoração Estratégica, Preparação de Imóveis, Mercado Imobiliário, Design de Interiores, Valorização Imobiliária, Venda de Imóveis, São Paulo">
+  <meta name="author" content="Stage House">
+  
+  <title>Stage House | Home Staging & Decoração Estratégica</title>
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  
+  <!-- Font Awesome Icons for premium touch (optional, we use inline SVGs for better performance, but loaded just in case) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Header -->
+  <header id="header" class="site-header">
+    <div class="header-container">
+      <a href="#inicio" class="logo" id="header-logo">
+        <span class="logo-light">STAGE HOUSE</span>
+      </a>
+      
+      <!-- Mobile Menu Button -->
+      <button class="mobile-nav-toggle" aria-controls="primary-navigation" aria-expanded="false" aria-label="Menu de Navegação">
+        <span class="hamburger"></span>
+      </button>
+
+      <!-- Navigation Links -->
+      <nav id="primary-navigation" class="primary-navigation">
+        <ul class="nav-list">
+          <li><a href="#inicio" class="nav-link">Início</a></li>
+          <li><a href="#proposta" class="nav-link">Benefícios</a></li>
+          <li><a href="#servicos" class="nav-link">Serviços</a></li>
+          <li><a href="#antes-depois" class="nav-link">Antes & Depois</a></li>
+          <li><a href="#processo" class="nav-link">Processo</a></li>
+          <li><a href="#depoimentos" class="nav-link">Depoimentos</a></li>
+          <li><a href="#sobre" class="nav-link">Sobre</a></li>
+          <li><a href="#contato" class="nav-link">Contato</a></li>
+        </ul>
+      </nav>
+      
+      <!-- Header CTA -->
+      <div class="header-cta">
+        <button class="btn btn-primary open-quote-modal">Solicitar orçamento</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    
+    <!-- Hero Section -->
+    <section id="inicio" class="hero-section">
+      <div class="hero-background">
+        <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1800&q=80" alt="Sala de estar elegantemente decorada pela Stage House" class="hero-img">
+        <div class="hero-overlay"></div>
+      </div>
+      
+      <div class="hero-content container">
+        <div class="hero-text-wrapper scroll-reveal">
+          <span class="hero-tag">Home Staging & Ambientação Profissional</span>
+          <h1 class="hero-title">Prepare seu imóvel para vender melhor</h1>
+          <p class="hero-subtitle">Home staging, decoração estratégica e ambientação profissional para transformar imóveis em espaços desejados.</p>
+          <div class="hero-actions">
+            <button class="btn btn-accent open-quote-modal">Solicitar orçamento</button>
+            <a href="#servicos" class="btn btn-secondary-light">Ver serviços</a>
+          </div>
+        </div>
+      </div>
+      
+      <div class="hero-scroll-indicator">
+        <a href="#proposta" aria-label="Rolar para baixo">
+          <span class="mouse-icon">
+            <span class="mouse-wheel"></span>
+          </span>
+        </a>
+      </div>
+    </section>
+
+    <!-- Proposta de Valor / Benefícios (Showcase Interativo Split-Layout) -->
+    <section id="proposta" class="proposta-section section-padding">
+      <div class="container">
+        
+        <!-- Header minimalista e sofisticado -->
+        <div class="section-header text-center scroll-reveal">
+          <span class="section-subtitle">Primeiras Impressões</span>
+          <h2 class="section-title">O Impacto do Home Staging</h2>
+          <p class="section-description" style="max-width: 800px; margin: 0 auto;">
+            No mercado imobiliário, a primeira impressão define o valor percebido. Nossa preparação estratégica de ambientes gera conexão emocional imediata, transformando visitantes em compradores decididos.
+          </p>
+        </div>
+
+        <!-- Container do Showcase -->
+        <div class="showcase-container scroll-reveal">
+          
+          <!-- Lado Esquerdo: Visual Frame (Imagens dinâmicas com Cross-Fade e Ken Burns) -->
+          <div class="showcase-visual">
+            <div class="showcase-frame">
+              <!-- Imagem 1: Valor percebido mais alto -->
+              <div class="showcase-img-item active" data-index="0">
+                <img src="https://images.unsplash.com/photo-1600585154526-990dced4db0d?auto=format&fit=crop&w=800&q=80" alt="Decoração premium destacando valor de mercado">
+              </div>
+              <!-- Imagem 2: Fotos mais atrativas -->
+              <div class="showcase-img-item" data-index="1">
+                <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=800&q=80" alt="Fotografia de interiores profissional para portais imobiliários">
+              </div>
+              <!-- Imagem 3: Mais visitas qualificadas -->
+              <div class="showcase-img-item" data-index="2">
+                <img src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=800&q=80" alt="Ambiente decorado acolhedor e atrativo">
+              </div>
+              <!-- Imagem 4: Menor tempo parado -->
+              <div class="showcase-img-item" data-index="3">
+                <img src="https://images.unsplash.com/photo-1560518883-ce09059eeffa?auto=format&fit=crop&w=800&q=80" alt="Imóvel vendido com rapidez devido ao staging">
+                <!-- Floating rotating golden stamp -->
+                <div class="gold-stamp-badge">
+                  <svg viewBox="0 0 100 100" class="gold-stamp-svg">
+                    <path id="circlePath" d="M 50, 50 m -35, 0 a 35,35 0 1,1 70,0 a 35,35 0 1,1 -70,0" fill="transparent" />
+                    <text class="gold-stamp-text">
+                      <textPath href="#circlePath" startOffset="0%">
+                        • VENDA 70% MAIS RÁPIDA • STAGING ESTRATÉGICO
+                      </textPath>
+                    </text>
+                  </svg>
+                  <div class="gold-stamp-center">
+                    <span>+70%</span>
+                  </div>
+                </div>
+              </div>
+              <!-- Imagem 5: Melhor experiência presencial -->
+              <div class="showcase-img-item" data-index="4">
+                <img src="https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&fit=crop&w=800&q=80" alt="Ambientação aconchegante e sensorial">
+              </div>
+              <div class="showcase-overlay"></div>
+            </div>
+          </div>
+
+          <!-- Lado Direito: Accordion de Benefícios -->
+          <div class="showcase-content">
+            <div class="showcase-list">
+              
+              <!-- Item 1 -->
+              <div class="showcase-item active" data-index="0">
+                <div class="showcase-item-header">
+                  <span class="showcase-number">01</span>
+                  <h3 class="showcase-item-title">Valor Percebido Elevado</h3>
+                  <span class="showcase-arrow"><i class="fa-solid fa-chevron-down"></i></span>
+                </div>
+                <div class="showcase-item-body">
+                  <p>Staging estratégico não é custo, é um multiplicador de lucro. Criamos layouts que destacam a amplitude e a sofisticação dos acabamentos, gerando percepção de valor diferenciada que justifica propostas de compra ou locação até 15% superiores.</p>
+                  <div class="showcase-cta">
+                    <button class="btn-text open-quote-modal" data-subject="Valorização Imobiliária: Valor Percebido Elevado">Valorizar Meu Imóvel <i class="fa-solid fa-arrow-right"></i></button>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Item 2 -->
+              <div class="showcase-item" data-index="1">
+                <div class="showcase-item-header">
+                  <span class="showcase-number">02</span>
+                  <h3 class="showcase-item-title">Fotos Mais Atrativas</h3>
+                  <span class="showcase-arrow"><i class="fa-solid fa-chevron-down"></i></span>
+                </div>
+                <div class="showcase-item-body">
+                  <p>A jornada do comprador moderno começa nas telas. Anúncios com imagens de ambientes preparados profissionalmente recebem até 3x mais cliques, destacando seu imóvel nos portais e gerando leads de alto interesse desde o primeiro dia.</p>
+                  <div class="showcase-cta">
+                    <button class="btn-text open-quote-modal" data-subject="Marketing Visual: Fotos Mais Atrativas">Atrair Mais Cliques <i class="fa-solid fa-arrow-right"></i></button>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Item 3 -->
+              <div class="showcase-item" data-index="2">
+                <div class="showcase-item-header">
+                  <span class="showcase-number">03</span>
+                  <h3 class="showcase-item-title">Visitas Qualificadas</h3>
+                  <span class="showcase-arrow"><i class="fa-solid fa-chevron-down"></i></span>
+                </div>
+                <div class="showcase-item-body">
+                  <p>Reduza as visitas frustradas de curiosos. Ao gerar conexão emocional imediata, o staging atrai compradores prontos para tomar uma decisão, que conseguem se visualizar morando no espaço desde o primeiro passo da visita física.</p>
+                  <div class="showcase-cta">
+                    <button class="btn-text open-quote-modal" data-subject="Foco em Leads: Visitas Qualificadas">Aumentar Visitas Qualificadas <i class="fa-solid fa-arrow-right"></i></button>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Item 4 -->
+              <div class="showcase-item" data-index="3">
+                <div class="showcase-item-header">
+                  <span class="showcase-number">04</span>
+                  <h3 class="showcase-item-title">Menor Tempo Parado</h3>
+                  <span class="showcase-arrow"><i class="fa-solid fa-chevron-down"></i></span>
+                </div>
+                <div class="showcase-item-body">
+                  <p>Tempo no mercado é desperdício financeiro. Imóveis com staging vendem até 70% mais rápido que a média comum, poupando milhares de reais em condomínio, IPTU e manutenção do imóvel vazio.</p>
+                  <div class="showcase-cta">
+                    <button class="btn-text open-quote-modal" data-subject="Giro Rápido: Menor Tempo Parado">Vender 70% Mais Rápido <i class="fa-solid fa-arrow-right"></i></button>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Item 5 -->
+              <div class="showcase-item" data-index="4">
+                <div class="showcase-item-header">
+                  <span class="showcase-number">05</span>
+                  <h3 class="showcase-item-title">Experiência Sensorial</h3>
+                  <span class="showcase-arrow"><i class="fa-solid fa-chevron-down"></i></span>
+                </div>
+                <div class="showcase-item-body">
+                  <p>Transformamos visitas em propostas reais. Integramos iluminação cênica indireta, aromatização personalizada exclusiva e detalhes aconchegantes para criar uma sensação acolhedora impossível de ser ignorada.</p>
+                  <div class="showcase-cta">
+                    <button class="btn-text open-quote-modal" data-subject="Ambientação Sensorial: Experiência Cozy">Criar Experiência Cozy <i class="fa-solid fa-arrow-right"></i></button>
+                  </div>
+                </div>
+              </div>
+
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Serviços Grid -->
+    <section id="servicos" class="servicos-section section-padding bg-alt">
+      <div class="container">
+        <div class="section-header text-center scroll-reveal">
+          <span class="section-subtitle">Soluções Completas</span>
+          <h2 class="section-title">Nossos Serviços</h2>
+          <p class="section-description">Soluções sob medida para valorizar apartamentos e casas, transformando-os em ativos altamente desejados.</p>
+        </div>
+
+        <div class="services-grid">
+          
+          <!-- Card 1 -->
+          <div class="service-card scroll-reveal">
+            <div class="service-img-wrapper">
+              <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=600&q=80" alt="Home Staging para imóveis vazios" class="service-img">
+            </div>
+            <div class="service-body">
+              <h3 class="service-card-title">Home Staging para imóveis vazios</h3>
+              <p class="service-card-desc">Mobiliamos provisoriamente o imóvel com peças leves e sofisticadas para dar noção de escala e acolhimento.</p>
+              <button class="btn-text open-quote-modal" data-subject="Home Staging para imóveis vazios">Saiba mais <i class="fa-solid fa-arrow-right"></i></button>
+            </div>
+          </div>
+
+          <!-- Card 2 -->
+          <div class="service-card scroll-reveal">
+            <div class="service-img-wrapper">
+              <img src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=600&q=80" alt="Home Staging para imóveis mobiliados" class="service-img">
+            </div>
+            <div class="service-body">
+              <h3 class="service-card-title">Home Staging para imóveis mobiliados</h3>
+              <p class="service-card-desc">Despersonalização, reorganização e inserção de peças estratégicas para rejuvenescer a decoração existente.</p>
+              <button class="btn-text open-quote-modal" data-subject="Home Staging para imóveis mobiliados">Saiba mais <i class="fa-solid fa-arrow-right"></i></button>
+            </div>
+          </div>
+
+          <!-- Card 3 -->
+          <div class="service-card scroll-reveal">
+            <div class="service-img-wrapper">
+              <img src="https://images.unsplash.com/photo-1581858726788-75bc0f6a952d?auto=format&fit=crop&w=600&q=80" alt="Consultoria para venda" class="service-img">
+            </div>
+            <div class="service-body">
+              <h3 class="service-card-title">Consultoria para venda</h3>
+              <p class="service-card-desc">Relatório técnico com recomendações pontuais de melhorias que o próprio proprietário pode executar.</p>
+              <button class="btn-text open-quote-modal" data-subject="Consultoria para venda">Saiba mais <i class="fa-solid fa-arrow-right"></i></button>
+            </div>
+          </div>
+
+          <!-- Card 4 -->
+          <div class="service-card scroll-reveal">
+            <div class="service-img-wrapper">
+              <img src="https://images.unsplash.com/photo-1616046229478-9901c5536a45?auto=format&fit=crop&w=600&q=80" alt="Redesign de ambientes" class="service-img">
+            </div>
+            <div class="service-body">
+              <h3 class="service-card-title">Redesign de ambientes</h3>
+              <p class="service-card-desc">Transformação rápida e inteligente de cômodos específicos para torná-los mais funcionais e visualmente belos.</p>
+              <button class="btn-text open-quote-modal" data-subject="Redesign de ambientes">Saiba mais <i class="fa-solid fa-arrow-right"></i></button>
+            </div>
+          </div>
+
+          <!-- Card 5 -->
+          <div class="service-card scroll-reveal">
+            <div class="service-img-wrapper">
+              <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=600&q=80" alt="Decoração para fotos e anúncios" class="service-img">
+            </div>
+            <div class="service-body">
+              <h3 class="service-card-title">Decoração para fotos e anúncios</h3>
+              <p class="service-card-desc">Ambientação cenográfica express focada exclusivamente no dia da sessão fotográfica profissional do imóvel.</p>
+              <button class="btn-text open-quote-modal" data-subject="Decoração para fotos e anúncios">Saiba mais <i class="fa-solid fa-arrow-right"></i></button>
+            </div>
+          </div>
+
+          <!-- Card 6 -->
+          <div class="service-card scroll-reveal">
+            <div class="service-img-wrapper">
+              <img src="https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?auto=format&fit=crop&w=600&q=80" alt="Preparação para open house" class="service-img">
+            </div>
+            <div class="service-body">
+              <h3 class="service-card-title">Preparação para open house</h3>
+              <p class="service-card-desc">Produção sensorial completa para eventos de visita coletiva: som ambiente, aromas e detalhes convidativos.</p>
+              <button class="btn-text open-quote-modal" data-subject="Preparação para open house">Saiba mais <i class="fa-solid fa-arrow-right"></i></button>
+            </div>
+          </div>
+
+          <!-- Card 7 -->
+          <div class="service-card scroll-reveal">
+            <div class="service-img-wrapper">
+              <img src="https://images.unsplash.com/photo-1507089947368-19c1da9775ae?auto=format&fit=crop&w=600&q=80" alt="Consultoria de cores e acabamentos" class="service-img">
+            </div>
+            <div class="service-body">
+              <h3 class="service-card-title">Consultoria de cores e acabamentos</h3>
+              <p class="service-card-desc">Indicação precisa de tintas, texturas e pequenos reparos estéticos que trazem enorme retorno visual.</p>
+              <button class="btn-text open-quote-modal" data-subject="Consultoria de cores e acabamentos">Saiba mais <i class="fa-solid fa-arrow-right"></i></button>
+            </div>
+          </div>
+
+          <!-- Card 8 -->
+          <div class="service-card scroll-reveal">
+            <div class="service-img-wrapper">
+              <img src="https://images.unsplash.com/photo-1540518614846-7eded433c457?auto=format&fit=crop&w=600&q=80" alt="Decoração sazonal e ambientação" class="service-img">
+            </div>
+            <div class="service-body">
+              <h3 class="service-card-title">Decoração sazonal e ambientação especial</h3>
+              <p class="service-card-desc">Criação de climas temáticos e temporários para eventos específicos de vendas no mercado de lançamentos.</p>
+              <button class="btn-text open-quote-modal" data-subject="Decoração sazonal e ambientação especial">Saiba mais <i class="fa-solid fa-arrow-right"></i></button>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Antes e Depois (Slider Interativo) -->
+    <section id="antes-depois" class="antes-depois-section section-padding">
+      <div class="container">
+        <div class="section-header text-center scroll-reveal">
+          <span class="section-subtitle">Visualização de Resultados</span>
+          <h2 class="section-title">O Poder da Transformação</h2>
+          <p class="section-description">Arraste a barra para o lado para ver como preparamos e valorizamos cada ambiente real.</p>
+        </div>
+
+        <div class="sliders-container">
+          
+          <!-- Slider 1 -->
+          <div class="slider-wrapper scroll-reveal">
+            <div class="slider-item before-after-slider">
+              <!-- Before Image -->
+              <div class="image-container before-img">
+                <img src="images/sala_antes.png?v=2" alt="Sala Integrada - Antes" class="slider-image-before">
+                <span class="badge badge-before">Antes</span>
+              </div>
+              <!-- After Image -->
+              <div class="image-container after-img">
+                <img src="images/sala_depois.png?v=2" alt="Sala Integrada - Depois" class="slider-image-after">
+                <span class="badge badge-after">Depois</span>
+              </div>
+              <!-- Handle/Slider bar -->
+              <div class="slider-handle" aria-hidden="true">
+                <span class="slider-handle-line"></span>
+                <span class="slider-handle-button">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
+                </span>
+                <span class="slider-handle-line"></span>
+              </div>
+              <input type="range" min="0" max="100" value="50" class="slider-range-input" aria-label="Ajustar visibilidade do antes e depois da Sala integrada">
+            </div>
+            <div class="slider-info">
+              <h3 class="slider-title">Sala integrada com mais luz, amplitude e sofisticação</h3>
+              <p class="slider-desc">Móveis e iluminação reposicionados para criar sensação de espaço moderno, elegante e convidativo.</p>
+            </div>
+          </div>
+
+          <!-- Slider 2 -->
+          <div class="slider-wrapper scroll-reveal">
+            <div class="slider-item before-after-slider">
+              <!-- Before Image -->
+              <div class="image-container before-img">
+                <img src="images/quarto_antes.png?v=2" alt="Quarto - Antes" class="slider-image-before">
+                <span class="badge badge-before">Antes</span>
+              </div>
+              <!-- After Image -->
+              <div class="image-container after-img">
+                <img src="images/quarto_depois.png?v=2" alt="Quarto - Depois" class="slider-image-after">
+                <span class="badge badge-after">Depois</span>
+              </div>
+              <!-- Handle/Slider bar -->
+              <div class="slider-handle" aria-hidden="true">
+                <span class="slider-handle-line"></span>
+                <span class="slider-handle-button">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
+                </span>
+                <span class="slider-handle-line"></span>
+              </div>
+              <input type="range" min="0" max="100" value="50" class="slider-range-input" aria-label="Ajustar visibilidade do antes e depois do Quarto transformado">
+            </div>
+            <div class="slider-info">
+              <h3 class="slider-title">Quarto transformado para transmitir conforto e desejo</h3>
+              <p class="slider-desc">Roupa de cama refinada e ambientação acolhedora geram conexão emocional imediata na visita presencial.</p>
+            </div>
+          </div>
+
+          <!-- Slider 3 -->
+          <div class="slider-wrapper scroll-reveal">
+            <div class="slider-item before-after-slider">
+              <!-- Before Image -->
+              <div class="image-container before-img">
+                <img src="images/cozinha_antes.png?v=2" alt="Cozinha - Antes" class="slider-image-before">
+                <span class="badge badge-before">Antes</span>
+              </div>
+              <!-- After Image -->
+              <div class="image-container after-img">
+                <img src="images/cozinha_depois.png?v=2" alt="Cozinha - Depois" class="slider-image-after">
+                <span class="badge badge-after">Depois</span>
+              </div>
+              <!-- Handle/Slider bar -->
+              <div class="slider-handle" aria-hidden="true">
+                <span class="slider-handle-line"></span>
+                <span class="slider-handle-button">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
+                </span>
+                <span class="slider-handle-line"></span>
+              </div>
+              <input type="range" min="0" max="100" value="50" class="slider-range-input" aria-label="Ajustar visibilidade do antes e depois da Cozinha reorganizada">
+            </div>
+            <div class="slider-info">
+              <h3 class="slider-title">Ambiente reorganizado para valorizar espaço e circulação</h3>
+              <p class="slider-desc">Remoção de excessos e curadoria estratégica de objetos realçam a amplitude e funcionalidade da cozinha.</p>
+            </div>
+          </div>
+
+          <!-- Slider 4 -->
+          <div class="slider-wrapper scroll-reveal">
+            <div class="slider-item before-after-slider">
+              <!-- Before Image -->
+              <div class="image-container before-img">
+                <img src="images/bar_antes.png?v=2" alt="Bar - Antes" class="slider-image-before">
+                <span class="badge badge-before">Antes</span>
+              </div>
+              <!-- After Image -->
+              <div class="image-container after-img">
+                <img src="images/bar_depois.png?v=2" alt="Bar - Depois" class="slider-image-after">
+                <span class="badge badge-after">Depois</span>
+              </div>
+              <!-- Handle/Slider bar -->
+              <div class="slider-handle" aria-hidden="true">
+                <span class="slider-handle-line"></span>
+                <span class="slider-handle-button">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
+                </span>
+                <span class="slider-handle-line"></span>
+              </div>
+              <input type="range" min="0" max="100" value="50" class="slider-range-input" aria-label="Ajustar visibilidade do antes e depois do Bar residencial">
+            </div>
+            <div class="slider-info">
+              <h3 class="slider-title">Bar residencial transformado em lounge moderno</h3>
+              <p class="slider-desc">Curadoria de iluminação LED e pintura de paredes valorizam o espaço de entretenimento.</p>
+            </div>
+          </div>
+
+          <!-- Slider 5 -->
+          <div class="slider-wrapper scroll-reveal">
+            <div class="slider-item before-after-slider">
+              <!-- Before Image -->
+              <div class="image-container before-img">
+                <img src="images/churrasco_antes.png?v=2" alt="Área de Churrasco - Antes" class="slider-image-before">
+                <span class="badge badge-before">Antes</span>
+              </div>
+              <!-- After Image -->
+              <div class="image-container after-img">
+                <img src="images/churrasco_depois.png?v=2" alt="Área de Churrasco - Depois" class="slider-image-after">
+                <span class="badge badge-after">Depois</span>
+              </div>
+              <!-- Handle/Slider bar -->
+              <div class="slider-handle" aria-hidden="true">
+                <span class="slider-handle-line"></span>
+                <span class="slider-handle-button">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
+                </span>
+                <span class="slider-handle-line"></span>
+              </div>
+              <input type="range" min="0" max="100" value="50" class="slider-range-input" aria-label="Ajustar visibilidade do antes e depois da Área de churrasco">
+            </div>
+            <div class="slider-info">
+              <h3 class="slider-title">Área gourmet renovada com sofisticação</h3>
+              <p class="slider-desc">Mobiliário adequado e revestimentos modernos transformam o quintal em uma área gourmet de destaque.</p>
+            </div>
+          </div>
+
+          <!-- Slider 6 -->
+          <div class="slider-wrapper scroll-reveal">
+            <div class="slider-item before-after-slider">
+              <!-- Before Image -->
+              <div class="image-container before-img">
+                <img src="images/gourmet_lago_antes.png?v=2" alt="Gourmet Interno - Antes" class="slider-image-before">
+                <span class="badge badge-before">Antes</span>
+              </div>
+              <!-- After Image -->
+              <div class="image-container after-img">
+                <img src="images/gourmet_lago_depois.png?v=2" alt="Gourmet Interno - Depois" class="slider-image-after">
+                <span class="badge badge-after">Depois</span>
+              </div>
+              <!-- Handle/Slider bar -->
+              <div class="slider-handle" aria-hidden="true">
+                <span class="slider-handle-line"></span>
+                <span class="slider-handle-button">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
+                </span>
+                <span class="slider-handle-line"></span>
+              </div>
+              <input type="range" min="0" max="100" value="50" class="slider-range-input" aria-label="Ajustar visibilidade do antes e depois da Área gourmet interna">
+            </div>
+            <div class="slider-info">
+              <h3 class="slider-title">Área gourmet interna com ilha e vista para o lago</h3>
+              <p class="slider-desc">Staging inteligente: armários revitalizados, eletrodomésticos de luxo, ilha com cooktop e sala de jantar integrada.</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Processo "Como Funciona" -->
+    <section id="processo" class="processo-section section-padding bg-alt">
+      <div class="container">
+        <div class="section-header text-center scroll-reveal">
+          <span class="section-subtitle">Etapas Claras</span>
+          <h2 class="section-title">Como funciona</h2>
+          <p class="section-description">Nosso método estruturado garante que o imóvel atinja o potencial máximo com o mínimo estresse.</p>
+        </div>
+
+        <div class="processo-timeline">
+          <!-- Step 1 -->
+          <div class="timeline-step scroll-reveal">
+            <div class="step-number">01</div>
+            <div class="step-content">
+              <h3 class="step-title">Diagnóstico do imóvel</h3>
+              <p class="step-desc">Visita técnica presencial ou virtual para identificar pontos críticos de melhoria, analisar o público-alvo e o perfil do mercado local.</p>
+            </div>
+          </div>
+
+          <!-- Step 2 -->
+          <div class="timeline-step scroll-reveal">
+            <div class="step-number">02</div>
+            <div class="step-content">
+              <h3 class="step-title">Plano de staging</h3>
+              <p class="step-desc">Desenho da estratégia sob medida, indicando o que será mantido, removido, transformado ou alugado para a ambientação.</p>
+            </div>
+          </div>
+
+          <!-- Step 3 -->
+          <div class="timeline-step scroll-reveal">
+            <div class="step-number">03</div>
+            <div class="step-content">
+              <h3 class="step-title">Curadoria de móveis & decoração</h3>
+              <p class="step-desc">Seleção cuidadosa de peças do nosso acervo e parceiros: mobiliário leve, obras de arte, têxteis e acessórios elegantes.</p>
+            </div>
+          </div>
+
+          <!-- Step 4 -->
+          <div class="timeline-step scroll-reveal">
+            <div class="step-number">04</div>
+            <div class="step-content">
+              <h3 class="step-title">Montagem e ambientação</h3>
+              <p class="step-desc">Execução rápida e profissional. Posicionamos cada elemento estrategicamente para destacar circulação, amplitude e beleza.</p>
+            </div>
+          </div>
+
+          <!-- Step 5 -->
+          <div class="timeline-step scroll-reveal">
+            <div class="step-number">05</div>
+            <div class="step-content">
+              <h3 class="step-title">Preparação para fotos e visitas</h3>
+              <p class="step-desc">O toque final com iluminação ideal e aromatização. O imóvel é entregue pronto para a sessão de fotos e primeiras visitas.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Depoimentos -->
+    <section id="depoimentos" class="depoimentos-section section-padding">
+      <div class="container">
+        <div class="section-header text-center scroll-reveal">
+          <span class="section-subtitle">Casos de Sucesso</span>
+          <h2 class="section-title">O que dizem nossos clientes</h2>
+          <p class="section-description">A satisfação de quem confiou na nossa estratégia para acelerar seus negócios imobiliários.</p>
+        </div>
+
+        <div class="testimonials-grid">
+          
+          <!-- Testimonial 1 -->
+          <div class="testimonial-card scroll-reveal">
+            <div class="testimonial-stars">★★★★★</div>
+            <p class="testimonial-text">"Meu apartamento de 3 dormitórios estava à venda há mais de 6 meses sem nenhuma proposta concreta. Após o trabalho de staging da Stage House, com móveis novos e ambientação sofisticada, vendemos o imóvel em apenas 15 dias e pelo valor pedido!"</p>
+            <div class="testimonial-author">
+              <div class="author-info">
+                <h4 class="author-name">Ricardo Santos</h4>
+                <p class="author-profile">Proprietário de imóvel residêncial</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Testimonial 2 -->
+          <div class="testimonial-card scroll-reveal">
+            <div class="testimonial-stars">★★★★★</div>
+            <p class="testimonial-text">"Como corretora de imóveis de alto padrão, indico o staging da Stage House para todos os meus clientes proprietários. As fotos nos portais ficam fantásticas e atraem três vezes mais visitas qualificadas que os anúncios comuns."</p>
+            <div class="testimonial-author">
+              <div class="author-info">
+                <h4 class="author-name">Mariana Costa</h4>
+                <p class="author-profile">Corretora Imobiliária Autônoma</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Testimonial 3 -->
+          <div class="testimonial-card scroll-reveal">
+            <div class="testimonial-stars">★★★★★</div>
+            <p class="testimonial-text">"Trabalho com reforma e revenda de casas. O investimento em home staging se provou o melhor multiplicador de valor que já utilizei. O staging da Stage House se pagou integralmente na primeira semana de veiculação rápida dos anúncios."</p>
+            <div class="testimonial-author">
+              <div class="author-info">
+                <h4 class="author-name">Thiago Melo</h4>
+                <p class="author-profile">Investidor Imobiliário</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Testimonial 4 -->
+          <div class="testimonial-card scroll-reveal">
+            <div class="testimonial-stars">★★★★★</div>
+            <p class="testimonial-text">"Contratamos a Stage House para ambientar o apartamento decorado de um lançamento de médio-alto padrão. O resultado de bom gosto e a sofisticação nas cores ajudaram a zerar o estoque em tempo recorde."</p>
+            <div class="testimonial-author">
+              <div class="author-info">
+                <h4 class="author-name">Camila Albuquerque</h4>
+                <p class="author-profile">Diretora de Incorporações</p>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Sobre -->
+    <section id="sobre" class="sobre-section section-padding bg-alt">
+      <div class="container">
+        <div class="sobre-grid">
+          <div class="sobre-image-container scroll-reveal">
+            <img src="https://images.unsplash.com/photo-1616046229478-9901c5536a45?auto=format&fit=crop&w=800&q=80" alt="Estrategistas da Stage House decorando" class="sobre-img">
+            <div class="experience-badge">
+              <span class="badge-num">100%</span>
+              <span class="badge-lbl">Focado em Venda</span>
+            </div>
+          </div>
+          <div class="sobre-content scroll-reveal">
+            <span class="section-subtitle">Quem Somos</span>
+            <h2 class="section-title">Design pensado para vender</h2>
+            <p class="sobre-text">A Stage House une estética de alto padrão, estratégia de marketing imobiliário e psicologia do consumidor para transformar imóveis comuns em espaços verdadeiramente memoráveis.</p>
+            <p class="sobre-text">Nosso trabalho vai muito além de decorar: estudamos o perfil do provável comprador do seu bairro e preparamos o layout, cores, móveis e aromas do imóvel para destacar o seu melhor potencial construtivo e de localização.</p>
+            
+            <div class="sobre-stats">
+              <div class="stat-item">
+                <span class="stat-number">200+</span>
+                <span class="stat-label">Imóveis Valorizados</span>
+              </div>
+              <div class="stat-item">
+                <span class="stat-number">15</span>
+                <span class="stat-label">Dias Média de Venda</span>
+              </div>
+              <div class="stat-item">
+                <span class="stat-number">12%</span>
+                <span class="stat-label">Valorização Média</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA Final & Contato Grid -->
+    <section id="contato" class="contato-section section-padding">
+      <div class="container">
+        <div class="contato-wrapper">
+          <div class="contato-intro scroll-reveal">
+            <span class="section-subtitle-light">Oportunidade</span>
+            <h2 class="cta-title">Seu imóvel pode causar uma primeira impressão muito melhor</h2>
+            <p class="cta-text">Fale com a Stage House e descubra como preparar seu imóvel de forma estratégica para se destacar no mercado, vender mais rápido e pelo melhor valor possível.</p>
+            
+            <div class="contact-info-list">
+              <div class="contact-info-item">
+                <span class="info-icon"><i class="fa-solid fa-phone"></i></span>
+                <div class="info-text">
+                  <span>Ligue ou Whatsapp</span>
+                  <strong>(11) 99876-5432</strong>
+                </div>
+              </div>
+              <div class="contact-info-item">
+                <span class="info-icon"><i class="fa-solid fa-envelope"></i></span>
+                <div class="info-text">
+                  <span>E-mail Corporativo</span>
+                  <strong>contato@stagehouse.com.br</strong>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Contact Form -->
+          <div class="form-container scroll-reveal" id="contato-formulario">
+            <h3 class="form-title">Solicitar Contato</h3>
+            <p class="form-subtitle">Preencha o formulário e nós ligaremos em até 24 horas.</p>
+            
+            <form id="contact-form" class="premium-form">
+              <div class="form-row">
+                <div class="form-group floating-label-group">
+                  <input type="text" id="contact-name" name="name" required placeholder=" " class="form-input">
+                  <label for="contact-name">Nome Completo</label>
+                </div>
+              </div>
+
+              <div class="form-grid-2">
+                <div class="form-group floating-label-group">
+                  <input type="email" id="contact-email" name="email" required placeholder=" " class="form-input">
+                  <label for="contact-email">E-mail</label>
+                </div>
+                <div class="form-group floating-label-group">
+                  <input type="tel" id="contact-phone" name="phone" required placeholder=" " class="form-input phone-mask">
+                  <label for="contact-phone">WhatsApp / Celular</label>
+                </div>
+              </div>
+
+              <div class="form-grid-2">
+                <div class="form-group floating-label-group">
+                  <input type="text" id="contact-city" name="city" required placeholder=" " class="form-input">
+                  <label for="contact-city">Cidade / Estado</label>
+                </div>
+                <div class="form-group select-group">
+                  <select id="contact-property-type" name="property_type" required class="form-select">
+                    <option value="" disabled selected hidden>Tipo de Imóvel</option>
+                    <option value="Apartamento">Apartamento</option>
+                    <option value="Casa">Casa</option>
+                    <option value="Cobertura">Cobertura</option>
+                    <option value="Comercial">Comercial</option>
+                  </select>
+                  <label for="contact-property-type" class="select-label">Tipo do Imóvel</label>
+                </div>
+              </div>
+
+              <div class="form-grid-2">
+                <div class="form-group select-group">
+                  <select id="contact-status" name="status" required class="form-select">
+                    <option value="" disabled selected hidden>Estado do Imóvel</option>
+                    <option value="Vazio">Vazio</option>
+                    <option value="Mobiliado">Mobiliado</option>
+                    <option value="Semimobiliado">Semimobiliado</option>
+                  </select>
+                  <label for="contact-status" class="select-label">Estado do Imóvel</label>
+                </div>
+                <div class="form-group select-group">
+                  <select id="contact-objective" name="objective" required class="form-select">
+                    <option value="" disabled selected hidden>Qual é seu objetivo?</option>
+                    <option value="Venda">Venda Rápida</option>
+                    <option value="Locação">Locação Valorizada</option>
+                    <option value="Fotos">Fotos para Anúncio</option>
+                    <option value="Open House">Preparação Open House</option>
+                    <option value="Consultoria">Apenas Consultoria</option>
+                  </select>
+                  <label for="contact-objective" class="select-label">Objetivo do Serviço</label>
+                </div>
+              </div>
+
+              <div class="form-group floating-label-group">
+                <textarea id="contact-message" name="message" required placeholder=" " class="form-input form-textarea" rows="3"></textarea>
+                <label for="contact-message">Fale um pouco sobre seu imóvel...</label>
+              </div>
+
+              <button type="submit" class="btn btn-accent btn-full">Enviar solicitação <i class="fa-solid fa-paper-plane" style="margin-left: 8px;"></i></button>
+            </form>
+            
+            <!-- Success Message (Hidden by default) -->
+            <div class="form-success-message" id="form-success">
+              <div class="success-icon"><i class="fa-solid fa-circle-check"></i></div>
+              <h3>Mensagem Enviada!</h3>
+              <p>Obrigado pelo contato. Nossa equipe de especialistas em staging analisará seus dados e entrará em contato em breve via WhatsApp.</p>
+              <button class="btn btn-secondary-dark reset-form-btn">Enviar outra mensagem</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col-brand">
+          <span class="footer-logo">STAGE HOUSE</span>
+          <p class="footer-tagline">Home Staging & Interior Styling</p>
+          <p class="footer-about">Preparando imóveis para encantar, valorizar e vender muito melhor no mercado imobiliário brasileiro.</p>
+          <div class="footer-socials">
+            <a href="https://instagram.com" class="social-link" aria-label="Instagram da Stage House" target="_blank" rel="noopener"><i class="fa-brands fa-instagram"></i></a>
+            <a href="https://whatsapp.com" class="social-link" aria-label="WhatsApp da Stage House" target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp"></i></a>
+            <a href="mailto:contato@stagehouse.com.br" class="social-link" aria-label="Enviar Email"><i class="fa-solid fa-envelope"></i></a>
+          </div>
+        </div>
+        
+        <div class="footer-col-links">
+          <h4 class="footer-col-title">Navegação</h4>
+          <ul class="footer-links-list">
+            <li><a href="#inicio">Início</a></li>
+            <li><a href="#proposta">Benefícios</a></li>
+            <li><a href="#servicos">Serviços</a></li>
+            <li><a href="#antes-depois">Antes & Depois</a></li>
+            <li><a href="#processo">Processo</a></li>
+            <li><a href="#depoimentos">Depoimentos</a></li>
+            <li><a href="#sobre">Sobre</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col-contact">
+          <h4 class="footer-col-title">Contato</h4>
+          <ul class="footer-contact-list">
+            <li>
+              <span class="contact-icon"><i class="fa-solid fa-location-dot"></i></span>
+              <span class="contact-text">Av. Brigadeiro Faria Lima, 1485 - Jardim Paulistano, São Paulo - SP</span>
+            </li>
+            <li>
+              <span class="contact-icon"><i class="fa-solid fa-phone"></i></span>
+              <span class="contact-text">(11) 99876-5432</span>
+            </li>
+            <li>
+              <span class="contact-icon"><i class="fa-solid fa-envelope"></i></span>
+              <span class="contact-text">contato@stagehouse.com.br</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 Stage House. Todos os direitos reservados. Design e marketing imobiliário estratégico.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Budget Modal / Dialog -->
+  <dialog id="budget-dialog" class="budget-modal">
+    <div class="modal-wrapper">
+      <button class="modal-close-btn close-quote-modal" aria-label="Fechar modal">&times;</button>
+      
+      <div class="modal-body-grid">
+        <div class="modal-info-side">
+          <div class="modal-info-content">
+            <span class="modal-tag">Stage House</span>
+            <h3 class="modal-side-title">Solicite seu Orçamento Gratuito</h3>
+            <p class="modal-side-text">Nossos especialistas estão prontos para ajudar a acelerar a venda do seu imóvel em São Paulo e região metropolitana.</p>
+            
+            <ul class="modal-bullets">
+              <li><svg class="bullet-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg> Análise rápida do potencial</li>
+              <li><svg class="bullet-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg> Orçamentos customizados</li>
+              <li><svg class="bullet-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg> Logística própria de montagem</li>
+            </ul>
+            
+            <div class="modal-badge-mini">
+              <strong>+70%</strong>
+              <span>Mais rápido na venda</span>
+            </div>
+          </div>
+        </div>
+        
+        <div class="modal-form-side">
+          <h4 class="modal-form-title">Preencha seus dados</h4>
+          <p class="modal-form-desc">Retornaremos em poucas horas com as opções de serviço ideais.</p>
+          
+          <form id="modal-quote-form" class="premium-form">
+            <input type="hidden" id="modal-subject-hidden" name="service_interest" value="Geral">
+            
+            <div class="form-group floating-label-group">
+              <input type="text" id="modal-name" name="name" required placeholder=" " class="form-input">
+              <label for="modal-name">Nome Completo</label>
+            </div>
+
+            <div class="form-group floating-label-group">
+              <input type="email" id="modal-email" name="email" required placeholder=" " class="form-input">
+              <label for="modal-email">E-mail</label>
+            </div>
+
+            <div class="form-group floating-label-group">
+              <input type="tel" id="modal-phone" name="phone" required placeholder=" " class="form-input phone-mask">
+              <label for="modal-phone">WhatsApp / Celular</label>
+            </div>
+
+            <div class="form-grid-2">
+              <div class="form-group select-group">
+                <select id="modal-property-type" name="property_type" required class="form-select">
+                  <option value="" disabled selected hidden>Tipo de Imóvel</option>
+                  <option value="Apartamento">Apartamento</option>
+                  <option value="Casa">Casa</option>
+                  <option value="Cobertura">Cobertura</option>
+                  <option value="Comercial">Comercial</option>
+                </select>
+                <label for="modal-property-type" class="select-label">Tipo</label>
+              </div>
+              <div class="form-group select-group">
+                <select id="modal-status" name="status" required class="form-select">
+                  <option value="" disabled selected hidden>Estado</option>
+                  <option value="Vazio">Vazio</option>
+                  <option value="Mobiliado">Mobiliado</option>
+                  <option value="Semimobiliado">Semimobiliado</option>
+                </select>
+                <label for="modal-status" class="select-label">Estado</label>
+              </div>
+            </div>
+
+            <div class="form-group floating-label-group">
+              <textarea id="modal-message" name="message" placeholder=" " class="form-input form-textarea" rows="2"></textarea>
+              <label for="modal-message">Mensagem ou observações adicionais</label>
+            </div>
+
+            <button type="submit" class="btn btn-accent btn-full">Solicitar orçamento rápido <i class="fa-solid fa-arrow-right" style="margin-left: 8px;"></i></button>
+          </form>
+
+          <!-- Success Inner Message (Hidden by default) -->
+          <div class="form-success-message" id="modal-success">
+            <div class="success-icon"><i class="fa-solid fa-circle-check"></i></div>
+            <h3>Solicitação Enviada!</h3>
+            <p>Seu pedido foi recebido com sucesso. Entraremos em contato muito em breve para agendar sua consultoria inicial.</p>
+            <button class="btn btn-accent close-quote-modal-btn">Fechar janela</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- JavaScript -->
+  <script src="script.js"></script>
+</body>
+</html>
